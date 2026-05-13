@@ -1,3 +1,3 @@
 # gitdemorepo
-<>br
+<br>
 This is my first repository
